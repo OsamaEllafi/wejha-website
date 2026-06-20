@@ -1,0 +1,67 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "stats": "2026 Metrics",
+    "quiz": "Majors Quiz",
+    "media": "Gallery & Media",
+    "brand": "Visual Identity"
+  },
+  "hero": {
+    "title": "Wejha Project 2026",
+    "slogan": "Your good choice is the beginning of your journey",
+    "campaign": "Always have a destination",
+    "hashtag": "#Your_destination_starts_here",
+    "cta": "Discover Your Path",
+    "sponsor": "Under the auspices of the General Secretariat of the Libyan Red Crescent — Benghazi Branch"
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Executive Summary of the Project",
+    "description": "Wejha Project 2026 is a strategic youth guidance and developmental project operating under the auspices of the General Secretariat of the Libyan Red Crescent — Benghazi Branch. Wejha aims to empower Libyan high school students to make informed academic and career choices, bridge the gap between secondary education and university life, and cultivate critical vocational and personal skills.",
+    "objectives_title": "Strategic Objectives",
+    "obj_academic_title": "Academic Guidance",
+    "obj_academic_desc": "Assisting high school students in identifying their career inclinations and choosing suitable university majors.",
+    "obj_capacity_title": "Capacity Building",
+    "obj_capacity_desc": "Organizing training workshops and developmental seminars based on real field data regarding demanded skills.",
+    "obj_data_title": "Data-Driven Decisions",
+    "obj_data_desc": "Utilizing field surveys to map the mindset, questions, and concerns of high school students.",
+    "obj_digital_title": "Digital Transformation",
+    "obj_digital_desc": "Building a comprehensive digital platform to manage events, register participants, track attendance, and provide interactive guidance."
+  },
+  "stats": {
+    "title": "2026 Student Survey",
+    "subtitle": "Key Analytical Field Indicators",
+    "intro": "During May 2026, the Wejha team conducted a comprehensive field survey targeting high school students in Benghazi. The data from 1,928 students across 27 schools was compiled and archived.",
+    "total_students": "Total Reached Students",
+    "schools": "Covered Schools",
+    "volunteers": "Data Archiving Team",
+    "female": "Female Ratio",
+    "male": "Male Ratio",
+    "colleges_title": "Top Desired Colleges",
+    "colleges_scientific": "Scientific Track Preferences",
+    "colleges_literary": "Literary Track Preferences",
+    "demanded_skills": "Top Demanded Skills",
+    "hobbies": "Top Hobbies for Personal Development",
+    "active_schools": "Most Active Schools in the Survey"
+  },
+  "media": {
+    "title": "Gallery & Media",
+    "subtitle": "Personal Interviews & Project Seasons",
+    "videos_title": "Visual Personal Interviews",
+    "videos_desc": "Watch success stories and guidance from inspiring doctors, engineers, and academics.",
+    "seasons_title": "Wejha Seasons Archive",
+    "seasons_desc": "Visual showcase of previous seasons' activities and preparation for Season 4."
+  },
+  "brand": {
+    "title": "Wejha Brand Identity 2026",
+    "subtitle": "Vision and Philosophy of the New Identity",
+    "description": "Wejha's visual identity has been redesigned to offer a dynamic, modern, and trustworthy aesthetic that appeals to youth while maintaining organizational professionalism. The process focused on flexibility, clarity, and scalability.",
+    "colors_title": "Core Color Palette",
+    "typography_title": "Official Fonts & Typography",
+    "merch_title": "Brand Mockups & Merchandise"
+  },
+  "volunteers": {
+    "appreciation": "Special appreciation goes to the dedicated Red Crescent volunteers who meticulously archived and verified all 1,928 paper survey forms:"
+  }
+}

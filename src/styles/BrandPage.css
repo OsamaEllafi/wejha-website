@@ -1,0 +1,328 @@
+.brand-page {
+  padding: 40px 20px 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Philosophy Section styling */
+.brand-philosophy-section {
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 60px;
+}
+
+.brand-philosophy-section h2 {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--color-navy);
+  border-bottom: 1px solid var(--glass-border);
+  padding-bottom: 15px;
+}
+
+[data-theme="dark"] .brand-philosophy-section h2 {
+  color: var(--text-primary);
+}
+
+.philosophy-text {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.philosophy-goals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.goal-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-inline-start: 4px solid var(--color-orange);
+  padding-inline-start: 15px;
+}
+
+.goal-item strong {
+  font-size: 1.1rem;
+  color: var(--text-primary);
+}
+
+.goal-item span {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+/* Sections structures and icons */
+.colors-section, .typography-section, .merchandise-section {
+  margin-bottom: 60px;
+}
+
+.section-header-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--glass-border);
+  padding-bottom: 15px;
+}
+
+.brand-sec-icon {
+  color: var(--color-orange);
+}
+
+.section-header-row h2 {
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: var(--color-navy);
+}
+
+[data-theme="dark"] .section-header-row h2 {
+  color: var(--text-primary);
+}
+
+/* Colors cards */
+.colors-detailed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.color-card-detailed {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  padding: 0;
+}
+
+.color-block-preview {
+  height: 120px;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 15px;
+}
+
+.copy-hex-btn {
+  background: rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: var(--transition-elastic);
+}
+
+.copy-hex-btn:hover {
+  transform: scale(1.1);
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.color-card-body {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.color-card-body h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.color-role {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-orange);
+}
+
+.color-codes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 5px;
+}
+
+.code-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.code-row code {
+  font-family: var(--font-arabic-body);
+}
+
+/* Typography show structure */
+.typography-showcase-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 20px 0;
+}
+
+.font-family-spec {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.font-main-spec-title {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--color-navy);
+}
+
+[data-theme="dark"] .font-main-spec-title {
+  color: var(--text-primary);
+}
+
+.font-spec-desc {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.font-weights-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.weight-item {
+  font-size: 1rem;
+  font-family: 'DIN Next LT Arabic', sans-serif;
+  color: var(--text-primary);
+}
+
+.w-heavy { font-weight: 900; }
+.w-bold { font-weight: 700; }
+.w-regular { font-weight: 400; }
+.w-light { font-weight: 300; }
+
+.font-hierarchy-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  border-inline-start: 1px solid var(--glass-border);
+  padding-inline-start: 40px;
+}
+
+.preview-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hierarchy-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-light);
+  letter-spacing: 0.5px;
+}
+
+/* Merchandise Gallery filtering styling */
+.merch-filter-menu {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.merch-filter-btn {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  color: var(--text-secondary);
+  padding: 10px 20px;
+  border-radius: 15px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: var(--transition-smooth);
+  font-family: var(--font-arabic-headers);
+}
+
+.merch-filter-btn:hover {
+  border-color: var(--color-orange);
+  color: var(--color-orange);
+}
+
+.merch-filter-btn.active {
+  background: var(--color-royal);
+  color: white;
+  border-color: var(--color-royal);
+  box-shadow: 0 4px 10px rgba(0, 56, 158, 0.2);
+}
+
+.merchandise-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.merch-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border-radius: 20px;
+  padding: 0;
+}
+
+.merch-img-container {
+  height: 200px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.merch-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: var(--transition-smooth);
+}
+
+.merch-card:hover .merch-img {
+  transform: scale(1.06);
+}
+
+.merch-card-footer {
+  padding: 15px;
+  border-top: 1px solid var(--glass-border);
+  text-align: center;
+  background: var(--glass-bg);
+}
+
+.merch-card-footer h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .typography-showcase-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .font-hierarchy-preview {
+    border-inline-start: none;
+    border-top: 1px solid var(--glass-border);
+    padding-inline-start: 0;
+    padding-top: 30px;
+  }
+}
